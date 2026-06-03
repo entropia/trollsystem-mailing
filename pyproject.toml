@@ -1,0 +1,23 @@
+[project]
+name = 'trollsystem-mailing'
+version = '0.0.1'
+description = 'Accesses the trollsystem database to send mails about news'
+readme = 'README.md'
+requires-python = '>=3.13'
+authors = [
+    { name = 'promasu' },
+]
+classifiers = [
+    'Programming Language :: Python',
+    'Programming Language :: Python :: 3',
+    'Programming Language :: Python :: 3 :: Only',
+    'Programming Language :: Python :: 3.13',
+    'Programming Language :: Python :: 3.14',
+]
+
+dependencies = [
+    'psycopg2-binary==2.9.12',
+]
+
+[project.urls]
+repository = 'https://github.com/entropia/trollsystem-mailing'
