@@ -18,7 +18,7 @@ DB_CONFIG = {
     'host': os.environ.get('DATABASE_HOST', 'postgres'),
     'port': int(os.environ.get('DATABASE_PORT', '5432')),
     'user': os.environ.get('DATABASE_USER', 'postgres'),
-    'password': os.environ.get('DATABASE_USER', 'postgres'),
+    'password': os.environ.get('DATABASE_PASSWORD', 'postgres'),
 }
 
 conn_auth = psycopg2.connect(dbname='trollsystem-auth', **DB_CONFIG)
